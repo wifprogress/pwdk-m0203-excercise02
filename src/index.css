@@ -239,11 +239,16 @@ code {
   justify-content: center;
 }
 
-.profile-desc > div {
-  justify-content: left;
+.profile-about {
+  text-align: justify;
 }
 
 .profile-picture {
   position: relative;
   left: 20%;
+}
+
+.profile-details {
+  text-align: justify;
+  line-height: 5px;
 }
