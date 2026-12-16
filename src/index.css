@@ -232,3 +232,18 @@ code {
   margin-top: 8px;
   color: #555555;
 }
+
+.profile-desc {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+}
+
+.profile-desc > div {
+  justify-content: left;
+}
+
+.profile-picture {
+  position: relative;
+  left: 20%;
+}
