@@ -252,3 +252,17 @@ code {
   text-align: justify;
   line-height: 5px;
 }
+
+.idea-section {
+  background-color: #f7cf46;
+  padding: 48px 24px 0;
+}
+
+.idea-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
